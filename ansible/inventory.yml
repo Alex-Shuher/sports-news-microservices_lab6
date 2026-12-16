@@ -1,0 +1,15 @@
+all:
+  children:
+    microservices:
+      hosts:
+        auth-service:
+          ansible_host: 127.0.0.1
+          ansible_port: 2221
+
+        servicesn:
+          ansible_host: 127.0.0.1
+          ansible_port: 2222
+
+        serviceu:
+          ansible_host: 127.0.0.1
+          ansible_port: 2223

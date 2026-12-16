@@ -1,0 +1,1 @@
+WRJD:\terms_7-8\ИРиСПС\labs\ApiGateway\TestProject1\TestProject1.csproj�CSharp13

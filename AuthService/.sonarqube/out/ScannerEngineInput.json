@@ -1,0 +1,96 @@
+{
+  "scannerProperties": [
+    {
+      "key": "sonar.scanner.app",
+      "value": "ScannerMSBuild"
+    },
+    {
+      "key": "sonar.scanner.appVersion",
+      "value": "11.3"
+    },
+    {
+      "key": "sonar.scanner.bootstrapStartTime",
+      "value": "1791844387000"
+    },
+    {
+      "key": "sonar.projectKey",
+      "value": "check-project-auth"
+    },
+    {
+      "key": "sonar.working.directory",
+      "value": "D:\\terms_7-8\\ИРиСПС\\labs\\AuthService\\.sonarqube\\out\\.sonar"
+    },
+    {
+      "key": "sonar.projectBaseDir",
+      "value": "D:\\terms_7-8\\ИРиСПС\\labs\\AuthService"
+    },
+    {
+      "key": "sonar.pullrequest.cache.basepath",
+      "value": "D:\\terms_7-8\\ИРиСПС\\labs\\AuthService"
+    },
+    {
+      "key": "sonar.sources",
+      "value": "D:\\terms_7-8\\ИРиСПС\\labs\\AuthService\\.dockerignore,D:\\terms_7-8\\ИРиСПС\\labs\\AuthService\\.vs\\AuthService\\config\\applicationhost.config,D:\\terms_7-8\\ИРиСПС\\labs\\AuthService\\.vs\\AuthService\\v17\\DocumentLayout.backup.json,D:\\terms_7-8\\ИРиСПС\\labs\\AuthService\\.vs\\AuthService\\v17\\DocumentLayout.json"
+    },
+    {
+      "key": "sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "sonar.modules",
+      "value": "E4A80A18-78F5-4485-B831-C23CF5B155B1"
+    },
+    {
+      "key": "E4A80A18-78F5-4485-B831-C23CF5B155B1.sonar.projectKey",
+      "value": "check-project-auth:E4A80A18-78F5-4485-B831-C23CF5B155B1"
+    },
+    {
+      "key": "E4A80A18-78F5-4485-B831-C23CF5B155B1.sonar.projectName",
+      "value": "AuthService"
+    },
+    {
+      "key": "E4A80A18-78F5-4485-B831-C23CF5B155B1.sonar.projectBaseDir",
+      "value": "D:\\terms_7-8\\ИРиСПС\\labs\\AuthService\\AuthService"
+    },
+    {
+      "key": "E4A80A18-78F5-4485-B831-C23CF5B155B1.sonar.working.directory",
+      "value": "D:\\terms_7-8\\ИРиСПС\\labs\\AuthService\\.sonarqube\\out\\.sonar\\mod0"
+    },
+    {
+      "key": "E4A80A18-78F5-4485-B831-C23CF5B155B1.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "E4A80A18-78F5-4485-B831-C23CF5B155B1.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "E4A80A18-78F5-4485-B831-C23CF5B155B1.sonar.sources",
+      "value": "D:\\terms_7-8\\ИРиСПС\\labs\\AuthService\\AuthService\\Controllers\\AuthController.cs,D:\\terms_7-8\\ИРиСПС\\labs\\AuthService\\AuthService\\Models\\AuthResponse.cs,D:\\terms_7-8\\ИРиСПС\\labs\\AuthService\\AuthService\\Models\\LoginRequest.cs,D:\\terms_7-8\\ИРиСПС\\labs\\AuthService\\AuthService\\Models\\LogoutRequest.cs,D:\\terms_7-8\\ИРиСПС\\labs\\AuthService\\AuthService\\Models\\RefreshRequest.cs,D:\\terms_7-8\\ИРиСПС\\labs\\AuthService\\AuthService\\Models\\UserFromUserService.cs,D:\\terms_7-8\\ИРиСПС\\labs\\AuthService\\AuthService\\Program.cs,D:\\terms_7-8\\ИРиСПС\\labs\\AuthService\\AuthService\\Services\\RedisService.cs,D:\\terms_7-8\\ИРиСПС\\labs\\AuthService\\AuthService\\obj\\Debug\\net9.0\\AuthService.GlobalUsings.g.cs,\"D:\\terms_7-8\\ИРиСПС\\labs\\AuthService\\AuthService\\obj\\Debug\\net9.0\\.NETCoreApp,Version=v9.0.AssemblyAttributes.cs\",D:\\terms_7-8\\ИРиСПС\\labs\\AuthService\\AuthService\\obj\\Debug\\net9.0\\AuthService.AssemblyInfo.cs,D:\\terms_7-8\\ИРиСПС\\labs\\AuthService\\AuthService\\obj\\Debug\\net9.0\\AuthService.MvcApplicationPartsAssemblyInfo.cs,D:\\terms_7-8\\ИРиСПС\\labs\\AuthService\\AuthService\\appsettings.Development.json,D:\\terms_7-8\\ИРиСПС\\labs\\AuthService\\AuthService\\appsettings.json,D:\\terms_7-8\\ИРиСПС\\labs\\AuthService\\AuthService\\AuthService.http,D:\\terms_7-8\\ИРиСПС\\labs\\AuthService\\AuthService\\Dockerfile,D:\\terms_7-8\\ИРиСПС\\labs\\AuthService\\AuthService\\Properties\\launchSettings.json,D:\\terms_7-8\\ИРиСПС\\labs\\AuthService\\AuthService\\obj\\AuthService.csproj.nuget.dgspec.json,D:\\terms_7-8\\ИРиСПС\\labs\\AuthService\\AuthService\\obj\\project.assets.json,D:\\terms_7-8\\ИРиСПС\\labs\\AuthService\\AuthService\\bin\\Debug\\net9.0\\appsettings.Development.json,D:\\terms_7-8\\ИРиСПС\\labs\\AuthService\\AuthService\\bin\\Debug\\net9.0\\appsettings.json,D:\\terms_7-8\\ИРиСПС\\labs\\AuthService\\AuthService\\bin\\Debug\\net9.0\\AuthService.deps.json,D:\\terms_7-8\\ИРиСПС\\labs\\AuthService\\AuthService\\bin\\Debug\\net9.0\\AuthService.runtimeconfig.json,D:\\terms_7-8\\ИРиСПС\\labs\\AuthService\\AuthService\\bin\\Debug\\net9.0\\AuthService.staticwebassets.endpoints.json,D:\\terms_7-8\\ИРиСПС\\labs\\AuthService\\AuthService\\obj\\Debug\\net9.0\\ApiEndpoints.json,D:\\terms_7-8\\ИРиСПС\\labs\\AuthService\\AuthService\\obj\\Debug\\net9.0\\rjsmcshtml.dswa.cache.json,D:\\terms_7-8\\ИРиСПС\\labs\\AuthService\\AuthService\\obj\\Debug\\net9.0\\rjsmrazor.dswa.cache.json,D:\\terms_7-8\\ИРиСПС\\labs\\AuthService\\AuthService\\obj\\Debug\\net9.0\\rpswa.dswa.cache.json,D:\\terms_7-8\\ИРиСПС\\labs\\AuthService\\AuthService\\obj\\Debug\\net9.0\\staticwebassets.build.endpoints.json,D:\\terms_7-8\\ИРиСПС\\labs\\AuthService\\AuthService\\obj\\Debug\\net9.0\\staticwebassets.build.json,D:\\terms_7-8\\ИРиСПС\\labs\\AuthService\\AuthService\\obj\\Debug\\net9.0\\EndpointInfo\\AuthService.json"
+    },
+    {
+      "key": "E4A80A18-78F5-4485-B831-C23CF5B155B1.sonar.cs.analyzer.projectOutPaths",
+      "value": "D:\\terms_7-8\\ИРиСПС\\labs\\AuthService\\.sonarqube\\out\\0"
+    },
+    {
+      "key": "E4A80A18-78F5-4485-B831-C23CF5B155B1.sonar.cs.roslyn.reportFilePaths",
+      "value": "D:\\terms_7-8\\ИРиСПС\\labs\\AuthService\\.sonarqube\\out\\0\\Issues.json"
+    },
+    {
+      "key": "E4A80A18-78F5-4485-B831-C23CF5B155B1.sonar.cs.scanner.telemetry",
+      "value": "D:\\terms_7-8\\ИРиСПС\\labs\\AuthService\\.sonarqube\\out\\0\\Telemetry.json"
+    },
+    {
+      "key": "sonar.token",
+      "value": "***"
+    },
+    {
+      "key": "sonar.host.url",
+      "value": "http://localhost:9000"
+    },
+    {
+      "key": "sonar.visualstudio.enable",
+      "value": "false"
+    }
+  ]
+}

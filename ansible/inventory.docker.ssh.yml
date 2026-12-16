@@ -1,0 +1,20 @@
+plugin: community.docker.docker_containers
+docker_host: "unix:///var/run/docker.sock"
+
+filters:
+  - include: >-
+      docker_config['Labels'].get('com.docker.compose.project', '') == 'labs' and
+      docker_config['Labels'].get('ssh_enabled', '') == 'true'
+  - exclude: true
+
+keyed_groups:
+  - key: "docker_config['Labels'].get('com.docker.compose.service', 'unknown')"
+    prefix: service
+    separator: "_"
+
+compose:
+  ansible_connection: "'ssh'"
+  ansible_user: "'ansible'"
+  ansible_host: "'127.0.0.1'"
+  ansible_ssh_private_key_file: "'/home/student/.ssh/ansible_lab'"
+  ansible_ssh_common_args: "'-o StrictHostKeyChecking=no'"

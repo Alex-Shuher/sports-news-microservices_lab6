@@ -1,0 +1,6 @@
+projectKey=check-project-auth
+serverUrl=http://localhost:9000
+serverVersion=26.9.0.129388
+dashboardUrl=http://localhost:9000/dashboard?id=check-project-auth
+ceTaskId=aa81d72c-88be-4584-af1c-d5c88b3cd0c3
+ceTaskUrl=http://localhost:9000/api/ce/task?id=aa81d72c-88be-4584-af1c-d5c88b3cd0c3

@@ -1,0 +1,135 @@
+compose_networks:
+  - monitoring
+
+compose_volumes:
+  - mongo_data
+  - redis_data
+  - kafka_data
+  - grafana_data
+
+# --- микросервисы ---
+docker_services:
+  - name: api-gateway
+    container: api-gateway
+    build: ../ApiGateway/ApiGateway
+    app_project: ApiGateway
+    ports:
+      - "5000:8080"
+    depends_on: ["sportnews-service", "users-service", "auth-service"]
+    env:
+      - Jwt__Key={{ jwt_key }}
+      - Jwt__Issuer={{ jwt_issuer }}
+      - Jwt__Audience={{ jwt_audience }}
+
+  - name: auth-service
+    container: auth-service
+    build: ../AuthService/AuthService
+    app_project: AuthService
+    ports:
+      - "5003:8080"
+      - "2221:22"
+    volumes:
+      - /mnt/d/terms_7-8/ИРиСПС/labs/ansible/ansible.pub:/run/ansible.pub:ro
+    depends_on: ["redis", "users-service"]
+    env:
+      - Jwt__Key={{ jwt_key }}
+      - Jwt__Issuer={{ jwt_issuer }}
+      - Jwt__Audience={{ jwt_audience }}
+      - Redis__ConnectionString=redis:6379
+      - UserService__Url=http://serviceu:8080
+    labels: 'ssh_enabled: "true"'
+
+  - name: sportnews-service
+    container: servicesn
+    build: ../lb5_SportNews/lb5_SportNews
+    app_project: lb5_SportNews 
+    ports:
+      - "7013:8080"
+      - "2222:22"
+    volumes:
+      - /mnt/d/terms_7-8/ИРиСПС/labs/ansible/ansible.pub:/run/ansible.pub:ro
+    depends_on: ["mongo", "kafka"]
+    env:
+      - ConnectionStrings__Default=mongodb://mongo:27017
+      - RedisCacheOptions__Configuration=redis:6379
+      - RedisCacheOptions__InstanceName=SportNews_
+      - Kafka__BootstrapServers=kafka:9092
+      - KAFKA_BOOTSTRAP_SERVERS=kafka:9092
+      - UserService__Url=http://serviceu:8080
+      - Jwt__Key={{ jwt_key }}
+      - Jwt__Issuer={{ jwt_issuer }}
+      - Jwt__Audience={{ jwt_audience }}
+    labels: 'ssh_enabled: "true"'
+
+  - name: users-service
+    container: serviceu
+    build: ../lb5_Users/lb5_Users
+    app_project: lb5_Users
+    ports:
+      - "7265:8080"
+      - "2223:22"
+    volumes:
+      - /mnt/d/terms_7-8/ИРиСПС/labs/ansible/ansible.pub:/run/ansible.pub:ro
+    depends_on: ["mongo", "kafka"]
+    env:
+      - ConnectionStrings__Default=mongodb://mongo:27017
+      - RedisCacheOptions__Configuration=redis:6379
+      - RedisCacheOptions__InstanceName=Users_
+      - Kafka__BootstrapServers=kafka:9092
+      - KAFKA_BOOTSTRAP_SERVERS=kafka:9092
+      - Jwt__Key={{ jwt_key }}
+      - Jwt__Issuer={{ jwt_issuer }}
+      - Jwt__Audience={{ jwt_audience }}
+    labels: 'ssh_enabled: "true"'
+
+# --- инфраструктура-
+infra_services:
+  - name: mongo
+    image: mongo:6
+    ports: ["27017:27017"]
+    volumes: ["mongo_data:/data/db"]
+
+  - name: redis
+    image: redis:alpine
+    ports: ["6379:6379"]
+    volumes: ["redis_data:/data"]
+    command: redis-server --appendonly yes
+
+  - name: redis-exporter
+    image: oliver006/redis_exporter:latest
+    ports: ["9121:9121"]
+    env: ["REDIS_ADDR=redis:6379"]
+
+  - name: kafka
+    image: apache/kafka:3.7.0
+    ports: ["9092:9092"]
+    volumes: ["kafka_data:/var/lib/kafka/data"]
+    healthcheck:
+      test: ["CMD", "/opt/kafka/bin/kafka-topics.sh", "--list", "--bootstrap-server", "localhost:9092"]
+    env:
+      KAFKA_NODE_ID: 1
+      KAFKA_PROCESS_ROLES: broker,controller
+      KAFKA_CONTROLLER_QUORUM_VOTERS: 1@kafka:9093
+      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+      KAFKA_LISTENERS: PLAINTEXT://0.0.0.0:9092,CONTROLLER://0.0.0.0:9093
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:9092
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: PLAINTEXT:PLAINTEXT,CONTROLLER:PLAINTEXT
+      KAFKA_LOG_DIRS: /var/lib/kafka/data
+      KAFKA_AUTO_CREATE_TOPICS_ENABLE: "true"
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
+      KAFKA_NUM_PARTITIONS: 1
+
+  - name: prometheus
+    image: prom/prometheus:latest
+    ports: ["9091:9090"]
+    volumes: ["./prometheus_6lb.yml:/etc/prometheus/prometheus.yml"]
+
+  - name: grafana
+    image: grafana/grafana:latest
+    ports: ["3003:3000"]
+    volumes: ["grafana_data:/var/lib/grafana"]
+    env:
+      GF_SECURITY_ADMIN_USER: admin
+      GF_SECURITY_ADMIN_PASSWORD: admin

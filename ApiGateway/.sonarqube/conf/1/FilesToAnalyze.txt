@@ -1,0 +1,13 @@
+﻿D:\terms_7-8\ИРиСПС\labs\ApiGateway\ApiGateway\AuthHeaderHandler.cs
+D:\terms_7-8\ИРиСПС\labs\ApiGateway\ApiGateway\Program.cs
+D:\terms_7-8\ИРиСПС\labs\ApiGateway\ApiGateway\obj\Debug\net9.0\ApiGateway.GlobalUsings.g.cs
+D:\terms_7-8\ИРиСПС\labs\ApiGateway\ApiGateway\obj\Debug\net9.0\.NETCoreApp,Version=v9.0.AssemblyAttributes.cs
+D:\terms_7-8\ИРиСПС\labs\ApiGateway\ApiGateway\obj\Debug\net9.0\ApiGateway.AssemblyInfo.cs
+D:\terms_7-8\ИРиСПС\labs\ApiGateway\ApiGateway\obj\Debug\net9.0\ApiGateway.MvcApplicationPartsAssemblyInfo.cs
+D:\terms_7-8\ИРиСПС\labs\ApiGateway\ApiGateway\appsettings.Development.json
+D:\terms_7-8\ИРиСПС\labs\ApiGateway\ApiGateway\appsettings.json
+D:\terms_7-8\ИРиСПС\labs\ApiGateway\ApiGateway\ocelot.json
+D:\terms_7-8\ИРиСПС\labs\ApiGateway\ApiGateway\ApiGateway.http
+D:\terms_7-8\ИРиСПС\labs\ApiGateway\ApiGateway\Dockerfile
+D:\terms_7-8\ИРиСПС\labs\ApiGateway\ApiGateway\Properties\launchSettings.json
+D:\terms_7-8\ИРиСПС\labs\ApiGateway\.dockerignore

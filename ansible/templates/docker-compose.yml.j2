@@ -1,0 +1,97 @@
+#jinja2: trim_blocks:True, lstrip_blocks:True
+
+services:
+{% for service in docker_services %}
+  {{ service.name }}:
+    build: {{ service.build }}
+    image: {{ service.name }}
+    container_name: {{ service.container }}
+    ports:
+{% for port in service.ports %}
+      - "{{ port }}"
+{% endfor %}
+{% if service.volumes is defined %}
+    volumes:
+{% for volume in service.volumes %}
+      - {{ volume }}
+{% endfor %}
+{% endif %}
+    depends_on:
+{% for dependency in service.depends_on %}
+      - {{ dependency }}
+{% endfor %}
+    restart: on-failure
+{% if service.env is defined %}
+    environment:
+{% for env_var in service.env %}
+      - {{ env_var }}
+{% endfor %}
+{% endif %}
+{% if service.labels is defined %}
+    labels:
+      {{ service.labels }}
+{% endif %}
+    networks:
+{% for network in compose_networks %}
+      - {{ network }}
+{% endfor %}
+{% endfor %}
+
+
+
+
+{% for service in infra_services %}
+  {{ service.name }}:
+    image: {{ service.image }}
+    container_name: {{ service.name }}
+    ports:
+{% for port in service.ports %}
+      - "{{ port }}"
+{% endfor %}
+{% if service.volumes is defined %}
+    volumes:
+{% for volume in service.volumes %}
+      - {{ volume }}
+{% endfor %}
+{% endif %}
+{% if service.command is defined %}
+    command: {{ service.command }}
+{% endif %}
+{% if service.env is defined %}
+    environment:
+{% if service.env is mapping %}
+{% for env_key, env_value in service.env.items() %}
+      {{ env_key }}: "{{ env_value }}"
+{% endfor %}
+{% else %}
+{% for env_var in service.env %}
+      - {{ env_var }}
+{% endfor %}
+{% endif %}
+{% endif %}
+{% if service.name == 'kafka' %}
+    healthcheck:
+      test: ["CMD", "/opt/kafka/bin/kafka-topics.sh", "--list", "--bootstrap-server", "localhost:9092"]
+      interval: 10s
+      timeout: 10s
+      retries: 5
+      start_period: 30s
+{% endif %}
+    networks:
+{% for network in compose_networks %}
+      - {{ network }}
+{% endfor %}
+{% endfor %}
+
+
+
+networks:
+{% for network in compose_networks %}
+  {{ network }}:
+    driver: bridge
+{% endfor %}
+
+volumes:
+{% for volume_name in compose_volumes %}
+  {{ volume_name }}:
+{% endfor %}

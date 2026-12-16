@@ -1,0 +1,13 @@
+plugin: community.docker.docker_containers
+
+docker_host: "unix:///var/run/docker.sock"
+
+filters:
+  - include: >-
+      docker_config['Labels'].get('com.docker.compose.project', '') == 'labs'
+  - exclude: true
+
+keyed_groups:
+  - key: "docker_config['Labels'].get('com.docker.compose.service', 'unknown')"
+    prefix: service
+    separator: "_"

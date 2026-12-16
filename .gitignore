@@ -1,0 +1,34 @@
+# Секреты и ключи
+.vault_pass
+*.key
+*.pem
+id_rsa*
+id_ed25519*
+ansible.pub
+login.json
+token.txt
+
+# Сгенерированные конфиги
+docker-5lb-compose.yml
+*.log
+
+# Кэши и артефакты сборки
+__pycache__/
+*.pyc
+.ansible/
+bin/
+obj/
+.vs/
+node_modules/
+
+# Старьё и архивы
+*.zip
+*.docx
+*.ps1
+# старые файлы лаб (опционально)
+docker-compose_4lb.yml
+docker-compose_5lb.yml
+docker-compose_6lb.yml
+prometheus_4lb.yml
+prometheus_5lb.yml
+prometheus_6lb.yml

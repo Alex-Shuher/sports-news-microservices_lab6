@@ -1,0 +1,136 @@
+{
+  "scannerProperties": [
+    {
+      "key": "sonar.scanner.app",
+      "value": "ScannerMSBuild"
+    },
+    {
+      "key": "sonar.scanner.appVersion",
+      "value": "11.3"
+    },
+    {
+      "key": "sonar.scanner.bootstrapStartTime",
+      "value": "1791852731000"
+    },
+    {
+      "key": "sonar.projectKey",
+      "value": "check-project-api"
+    },
+    {
+      "key": "sonar.working.directory",
+      "value": "D:\\terms_7-8\\ИРиСПС\\labs\\ApiGateway\\.sonarqube\\out\\.sonar"
+    },
+    {
+      "key": "sonar.projectBaseDir",
+      "value": "D:\\terms_7-8\\ИРиСПС\\labs\\ApiGateway"
+    },
+    {
+      "key": "sonar.pullrequest.cache.basepath",
+      "value": "D:\\terms_7-8\\ИРиСПС\\labs\\ApiGateway"
+    },
+    {
+      "key": "sonar.sources",
+      "value": "D:\\terms_7-8\\ИРиСПС\\labs\\ApiGateway\\.vs\\ApiGateway\\config\\applicationhost.config,D:\\terms_7-8\\ИРиСПС\\labs\\ApiGateway\\.vs\\ApiGateway\\v17\\DocumentLayout.backup.json,D:\\terms_7-8\\ИРиСПС\\labs\\ApiGateway\\.vs\\ApiGateway\\v17\\DocumentLayout.json,D:\\terms_7-8\\ИРиСПС\\labs\\ApiGateway\\.dockerignore"
+    },
+    {
+      "key": "sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "sonar.modules",
+      "value": "A3B36889-4F02-4E7D-8D24-83F25EE9CA26,563A162E-5447-4B06-BA57-F2441FEF490A"
+    },
+    {
+      "key": "A3B36889-4F02-4E7D-8D24-83F25EE9CA26.sonar.projectKey",
+      "value": "check-project-api:A3B36889-4F02-4E7D-8D24-83F25EE9CA26"
+    },
+    {
+      "key": "A3B36889-4F02-4E7D-8D24-83F25EE9CA26.sonar.projectName",
+      "value": "TestProject1"
+    },
+    {
+      "key": "A3B36889-4F02-4E7D-8D24-83F25EE9CA26.sonar.projectBaseDir",
+      "value": "D:\\terms_7-8\\ИРиСПС\\labs\\ApiGateway\\TestProject1"
+    },
+    {
+      "key": "A3B36889-4F02-4E7D-8D24-83F25EE9CA26.sonar.working.directory",
+      "value": "D:\\terms_7-8\\ИРиСПС\\labs\\ApiGateway\\.sonarqube\\out\\.sonar\\mod0"
+    },
+    {
+      "key": "A3B36889-4F02-4E7D-8D24-83F25EE9CA26.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "A3B36889-4F02-4E7D-8D24-83F25EE9CA26.sonar.sources",
+      "value": ""
+    },
+    {
+      "key": "A3B36889-4F02-4E7D-8D24-83F25EE9CA26.sonar.tests",
+      "value": "D:\\terms_7-8\\ИРиСПС\\labs\\ApiGateway\\TestProject1\\UnitTest1.cs,D:\\terms_7-8\\ИРиСПС\\labs\\ApiGateway\\TestProject1\\obj\\project.assets.json,D:\\terms_7-8\\ИРиСПС\\labs\\ApiGateway\\TestProject1\\obj\\TestProject1.csproj.nuget.dgspec.json,D:\\terms_7-8\\ИРиСПС\\labs\\ApiGateway\\TestProject1\\bin\\Debug\\net9.0\\TestProject1.deps.json,D:\\terms_7-8\\ИРиСПС\\labs\\ApiGateway\\TestProject1\\bin\\Debug\\net9.0\\TestProject1.runtimeconfig.json"
+    },
+    {
+      "key": "A3B36889-4F02-4E7D-8D24-83F25EE9CA26.sonar.cs.analyzer.projectOutPaths",
+      "value": "D:\\terms_7-8\\ИРиСПС\\labs\\ApiGateway\\.sonarqube\\out\\0"
+    },
+    {
+      "key": "A3B36889-4F02-4E7D-8D24-83F25EE9CA26.sonar.cs.roslyn.reportFilePaths",
+      "value": "D:\\terms_7-8\\ИРиСПС\\labs\\ApiGateway\\.sonarqube\\out\\0\\Issues.json"
+    },
+    {
+      "key": "A3B36889-4F02-4E7D-8D24-83F25EE9CA26.sonar.cs.scanner.telemetry",
+      "value": "D:\\terms_7-8\\ИРиСПС\\labs\\ApiGateway\\.sonarqube\\out\\0\\Telemetry.json"
+    },
+    {
+      "key": "563A162E-5447-4B06-BA57-F2441FEF490A.sonar.projectKey",
+      "value": "check-project-api:563A162E-5447-4B06-BA57-F2441FEF490A"
+    },
+    {
+      "key": "563A162E-5447-4B06-BA57-F2441FEF490A.sonar.projectName",
+      "value": "ApiGateway"
+    },
+    {
+      "key": "563A162E-5447-4B06-BA57-F2441FEF490A.sonar.projectBaseDir",
+      "value": "D:\\terms_7-8\\ИРиСПС\\labs\\ApiGateway\\ApiGateway"
+    },
+    {
+      "key": "563A162E-5447-4B06-BA57-F2441FEF490A.sonar.working.directory",
+      "value": "D:\\terms_7-8\\ИРиСПС\\labs\\ApiGateway\\.sonarqube\\out\\.sonar\\mod1"
+    },
+    {
+      "key": "563A162E-5447-4B06-BA57-F2441FEF490A.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "563A162E-5447-4B06-BA57-F2441FEF490A.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "563A162E-5447-4B06-BA57-F2441FEF490A.sonar.sources",
+      "value": "D:\\terms_7-8\\ИРиСПС\\labs\\ApiGateway\\ApiGateway\\appsettings.Development.json,D:\\terms_7-8\\ИРиСПС\\labs\\ApiGateway\\ApiGateway\\appsettings.json,D:\\terms_7-8\\ИРиСПС\\labs\\ApiGateway\\ApiGateway\\Dockerfile,D:\\terms_7-8\\ИРиСПС\\labs\\ApiGateway\\ApiGateway\\ocelot.json,D:\\terms_7-8\\ИРиСПС\\labs\\ApiGateway\\ApiGateway\\obj\\ApiGateway.csproj.nuget.dgspec.json,D:\\terms_7-8\\ИРиСПС\\labs\\ApiGateway\\ApiGateway\\obj\\project.assets.json,D:\\terms_7-8\\ИРиСПС\\labs\\ApiGateway\\ApiGateway\\Properties\\launchSettings.json,D:\\terms_7-8\\ИРиСПС\\labs\\ApiGateway\\ApiGateway\\bin\\Debug\\net9.0\\ApiGateway.deps.json,D:\\terms_7-8\\ИРиСПС\\labs\\ApiGateway\\ApiGateway\\bin\\Debug\\net9.0\\ApiGateway.runtimeconfig.json,D:\\terms_7-8\\ИРиСПС\\labs\\ApiGateway\\ApiGateway\\bin\\Debug\\net9.0\\ApiGateway.staticwebassets.endpoints.json,D:\\terms_7-8\\ИРиСПС\\labs\\ApiGateway\\ApiGateway\\bin\\Debug\\net9.0\\appsettings.Development.json,D:\\terms_7-8\\ИРиСПС\\labs\\ApiGateway\\ApiGateway\\bin\\Debug\\net9.0\\appsettings.json,D:\\terms_7-8\\ИРиСПС\\labs\\ApiGateway\\ApiGateway\\bin\\Debug\\net9.0\\ocelot.json,D:\\terms_7-8\\ИРиСПС\\labs\\ApiGateway\\ApiGateway\\obj\\Debug\\net9.0\\ApiEndpoints.json,D:\\terms_7-8\\ИРиСПС\\labs\\ApiGateway\\ApiGateway\\obj\\Debug\\net9.0\\rjsmcshtml.dswa.cache.json,D:\\terms_7-8\\ИРиСПС\\labs\\ApiGateway\\ApiGateway\\obj\\Debug\\net9.0\\rjsmrazor.dswa.cache.json,D:\\terms_7-8\\ИРиСПС\\labs\\ApiGateway\\ApiGateway\\obj\\Debug\\net9.0\\rpswa.dswa.cache.json,D:\\terms_7-8\\ИРиСПС\\labs\\ApiGateway\\ApiGateway\\obj\\Debug\\net9.0\\staticwebassets.build.endpoints.json,D:\\terms_7-8\\ИРиСПС\\labs\\ApiGateway\\ApiGateway\\obj\\Debug\\net9.0\\staticwebassets.build.json,D:\\terms_7-8\\ИРиСПС\\labs\\ApiGateway\\ApiGateway\\obj\\Debug\\net9.0\\EndpointInfo\\ApiGateway.json,D:\\terms_7-8\\ИРиСПС\\labs\\ApiGateway\\ApiGateway\\AuthHeaderHandler.cs,D:\\terms_7-8\\ИРиСПС\\labs\\ApiGateway\\ApiGateway\\Program.cs,D:\\terms_7-8\\ИРиСПС\\labs\\ApiGateway\\ApiGateway\\obj\\Debug\\net9.0\\ApiGateway.GlobalUsings.g.cs,\"D:\\terms_7-8\\ИРиСПС\\labs\\ApiGateway\\ApiGateway\\obj\\Debug\\net9.0\\.NETCoreApp,Version=v9.0.AssemblyAttributes.cs\",D:\\terms_7-8\\ИРиСПС\\labs\\ApiGateway\\ApiGateway\\obj\\Debug\\net9.0\\ApiGateway.AssemblyInfo.cs,D:\\terms_7-8\\ИРиСПС\\labs\\ApiGateway\\ApiGateway\\obj\\Debug\\net9.0\\ApiGateway.MvcApplicationPartsAssemblyInfo.cs,D:\\terms_7-8\\ИРиСПС\\labs\\ApiGateway\\ApiGateway\\ApiGateway.http"
+    },
+    {
+      "key": "563A162E-5447-4B06-BA57-F2441FEF490A.sonar.cs.analyzer.projectOutPaths",
+      "value": "D:\\terms_7-8\\ИРиСПС\\labs\\ApiGateway\\.sonarqube\\out\\1"
+    },
+    {
+      "key": "563A162E-5447-4B06-BA57-F2441FEF490A.sonar.cs.roslyn.reportFilePaths",
+      "value": "D:\\terms_7-8\\ИРиСПС\\labs\\ApiGateway\\.sonarqube\\out\\1\\Issues.json"
+    },
+    {
+      "key": "563A162E-5447-4B06-BA57-F2441FEF490A.sonar.cs.scanner.telemetry",
+      "value": "D:\\terms_7-8\\ИРиСПС\\labs\\ApiGateway\\.sonarqube\\out\\1\\Telemetry.json"
+    },
+    {
+      "key": "sonar.token",
+      "value": "***"
+    },
+    {
+      "key": "sonar.host.url",
+      "value": "http://localhost:9000"
+    },
+    {
+      "key": "sonar.visualstudio.enable",
+      "value": "false"
+    }
+  ]
+}

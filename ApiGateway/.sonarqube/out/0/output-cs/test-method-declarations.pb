@@ -1,0 +1,7 @@
+�
+CD:\terms_7-8\ИРиСПС\labs\ApiGateway\TestProject1\UnitTest1.csTestProject1]
+#TestProject1.UnitTest1.ApiAuthTests6Test1_Authentication_WithValidCredentials_ReturnsTokeng
+#TestProject1.UnitTest1.ApiAuthTests@Test2_AccessToProtectedEndpoint_WithoutToken_ReturnsUnauthorized_
+#TestProject1.UnitTest1.ApiAuthTests8Test3_AccessToProtectedEndpoint_WithValidToken_ReturnsOkh
+#TestProject1.UnitTest1.ApiAuthTestsATest4_AccessToProtectedEndpoint_WithFakeToken_ReturnsUnauthorizedk
+#TestProject1.UnitTest1.ApiAuthTestsDTest5_AccessToProtectedEndpoint_WithExpiredToken_ReturnsUnauthorized

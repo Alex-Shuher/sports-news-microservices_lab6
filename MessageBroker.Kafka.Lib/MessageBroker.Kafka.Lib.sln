@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37111.16 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MessageBroker.Kafka.Lib", "MessageBroker.Kafka.Lib\MessageBroker.Kafka.Lib.csproj", "{953F6BE1-C5CF-4BF1-A1FA-30A687F01A63}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{953F6BE1-C5CF-4BF1-A1FA-30A687F01A63}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{953F6BE1-C5CF-4BF1-A1FA-30A687F01A63}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{953F6BE1-C5CF-4BF1-A1FA-30A687F01A63}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{953F6BE1-C5CF-4BF1-A1FA-30A687F01A63}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EA5DFAC7-1878-4FCB-9542-1D96E628B96D}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37111.16
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "lb5_SportNews", "lb5_SportNews\lb5_SportNews.csproj", "{8D35F526-8E17-477C-B356-2E779DDDA355}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestProject1", "TestProject1\TestProject1.csproj", "{8A406F44-60D0-4B1F-A9B4-6767477F0BDF}"
+	ProjectSection(ProjectDependencies) = postProject
+		{8D35F526-8E17-477C-B356-2E779DDDA355} = {8D35F526-8E17-477C-B356-2E779DDDA355}
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8D35F526-8E17-477C-B356-2E779DDDA355}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8D35F526-8E17-477C-B356-2E779DDDA355}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8D35F526-8E17-477C-B356-2E779DDDA355}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8D35F526-8E17-477C-B356-2E779DDDA355}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8A406F44-60D0-4B1F-A9B4-6767477F0BDF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8A406F44-60D0-4B1F-A9B4-6767477F0BDF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8A406F44-60D0-4B1F-A9B4-6767477F0BDF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8A406F44-60D0-4B1F-A9B4-6767477F0BDF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4EF72F94-7843-4814-8A52-AFA6D811638F}
+	EndGlobalSection
+EndGlobal

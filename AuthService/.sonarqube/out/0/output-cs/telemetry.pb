@@ -1,0 +1,1 @@
+VRID:\terms_7-8\ИРиСПС\labs\AuthService\AuthService\AuthService.csproj�CSharp13

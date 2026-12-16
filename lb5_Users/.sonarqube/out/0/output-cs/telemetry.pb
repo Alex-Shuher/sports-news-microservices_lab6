@@ -1,0 +1,1 @@
+PRCD:\terms_7-8\ИРиСПС\labs\lb5_Users\lb5_Users\lb5_Users.csproj�CSharp13

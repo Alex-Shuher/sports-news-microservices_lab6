@@ -1,0 +1,42 @@
+- name: Декларативная сборка и запуск микросервисов
+  hosts: docker_manager
+  gather_facts: false
+  vars_files:
+    - group_vars/all.yml
+    - group_vars/secrets.yml
+
+  tasks:
+    - name: 0. Git: получение актуального состояния репозитория
+      ansible.builtin.git:
+        repo: "git@github.com:Alex-Shuher/sports-news-microservices_lab6.git"
+        dest: "/mnt/d/terms_7-8/ИРиСПС/labs"
+        version: main
+        accept_hostkey: yes
+        force: yes
+      register: git_result
+
+    - name: 1. Сборка Docker-образов для сервисов
+      community.docker.docker_image:
+        name: "{{ item.name }}"
+        build:
+          path: "{{ item.build }}"
+          args:
+            APP_PROJECT: "{{ item.app_project }}"
+        source: build
+        force_source: yes
+      loop: "{{ docker_services }}"
+      
+
+    - name: 2. Генерация итогового docker-compose.yml из шаблона
+      ansible.builtin.template:
+        src: templates/docker-compose.yml.j2
+        dest: /mnt/d/terms_7-8/ИРиСПС/labs/docker-5lb-compose.yml
+        mode: '644'
+
+    - name: 3. Запуск проекта через Docker Compose
+      community.docker.docker_compose_v2:
+        project_src: /mnt/d/terms_7-8/ИРиСПС/labs
+        files:
+          - docker-5lb-compose.yml
+        state: present
+        build: never

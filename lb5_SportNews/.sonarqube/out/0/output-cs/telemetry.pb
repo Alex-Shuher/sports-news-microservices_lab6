@@ -1,0 +1,1 @@
+\ROD:\terms_7-8\ИРиСПС\labs\lb5_SportNews\lb5_SportNews\lb5_SportNews.csproj�CSharp13

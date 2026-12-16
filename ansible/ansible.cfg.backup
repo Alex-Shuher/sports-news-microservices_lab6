@@ -1,0 +1,6 @@
+[defaults]
+inventory = ./inventory.yml
+host_key_checking = False
+remote_user = ansible
+private_key_file = /home/student/.ssh/ansible_lab
+interpreter_python = auto_silent

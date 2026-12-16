@@ -1,0 +1,27 @@
+plugin: community.docker.docker_containers
+docker_host: "unix:///var/run/docker.sock"
+
+filters:
+  - include: >-
+      docker_config['Labels'].get('com.docker.compose.project', '') == 'labs' and
+      docker_config['Labels'].get('ssh_enabled', '') == 'true'
+  - exclude: true
+
+keyed_groups:
+  # 1. Группируем по имени сервиса
+  - key: "docker_config['Labels'].get('com.docker.compose.service', 'unknown')"
+    prefix: service
+    separator: "_"
+  # 2. Группируем по внешнему порту. Плагин создаст группы: port_2221, port_2222 и т.д.
+  - key: "docker_config['NetworkSettings']['Ports']['22/tcp'][0]['HostPort']"
+    prefix: port
+    separator: "_"
+
+compose:
+  ansible_connection: "'ssh'"
+  ansible_user: "'ansible'"
+  ansible_host: "'127.0.0.1'"
+  ansible_ssh_private_key_file: "'/home/student/.ssh/ansible_lab'"
+  ansible_ssh_common_args: "'-o StrictHostKeyChecking=no'"
+  # 3. ВЫТАСКИВАЕМ ПОРТ ИЗ НАЗВАНИЯ ГРУППЫ через Jinja2!
+  ansible_port: "{{ group_names | select('match', '^port_') | map('regex_replace', '^port_', '') | first | default(22) | int }}"

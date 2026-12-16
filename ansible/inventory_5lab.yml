@@ -1,0 +1,24 @@
+all:
+  children:
+    docker_manager:
+      hosts:
+        localhost:
+          ansible_connection: local
+
+    microservices:
+      hosts:
+        api-gateway:
+        auth-service:
+        servicesn:
+        serviceu:
+
+    databases:
+      hosts:
+        mongo:
+        redis:
+
+    infrastructure:
+      hosts:
+        kafka:
+        prometheus:
+        grafana:

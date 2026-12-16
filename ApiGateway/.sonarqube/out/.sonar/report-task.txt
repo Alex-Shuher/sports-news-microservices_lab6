@@ -1,0 +1,6 @@
+projectKey=check-project-api
+serverUrl=http://localhost:9000
+serverVersion=26.9.0.129388
+dashboardUrl=http://localhost:9000/dashboard?id=check-project-api
+ceTaskId=49e8eaaa-a3c6-4d96-8a37-36f22c66e299
+ceTaskUrl=http://localhost:9000/api/ce/task?id=49e8eaaa-a3c6-4d96-8a37-36f22c66e299

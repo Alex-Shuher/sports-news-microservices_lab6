@@ -1,0 +1,6 @@
+projectKey=check-project-users
+serverUrl=http://localhost:9000
+serverVersion=26.9.0.129388
+dashboardUrl=http://localhost:9000/dashboard?id=check-project-users
+ceTaskId=5c141ac3-8fce-4c37-9b1d-dcb09efe382d
+ceTaskUrl=http://localhost:9000/api/ce/task?id=5c141ac3-8fce-4c37-9b1d-dcb09efe382d

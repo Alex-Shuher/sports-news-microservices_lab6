@@ -1,0 +1,1 @@
+ZRMD:\terms_7-8\ИРиСПС\labs\lb5_SportNews\TestProject1\TestProject1.csproj�CSharp13

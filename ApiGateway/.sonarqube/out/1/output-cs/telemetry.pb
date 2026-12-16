@@ -1,0 +1,1 @@
+SRFD:\terms_7-8\ИРиСПС\labs\ApiGateway\ApiGateway\ApiGateway.csproj�CSharp13

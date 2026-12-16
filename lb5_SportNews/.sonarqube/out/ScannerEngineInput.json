@@ -1,0 +1,136 @@
+{
+  "scannerProperties": [
+    {
+      "key": "sonar.scanner.app",
+      "value": "ScannerMSBuild"
+    },
+    {
+      "key": "sonar.scanner.appVersion",
+      "value": "11.3"
+    },
+    {
+      "key": "sonar.scanner.bootstrapStartTime",
+      "value": "1791842606000"
+    },
+    {
+      "key": "sonar.projectKey",
+      "value": "check-project-news"
+    },
+    {
+      "key": "sonar.working.directory",
+      "value": "D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\.sonarqube\\out\\.sonar"
+    },
+    {
+      "key": "sonar.projectBaseDir",
+      "value": "D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews"
+    },
+    {
+      "key": "sonar.pullrequest.cache.basepath",
+      "value": "D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews"
+    },
+    {
+      "key": "sonar.sources",
+      "value": "D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\.dockerignore,D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\.vs\\lb5_SportNews\\config\\applicationhost.config,D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\.vs\\lb5_SportNews\\v17\\DocumentLayout.backup.json,D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\.vs\\lb5_SportNews\\v17\\DocumentLayout.json"
+    },
+    {
+      "key": "sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "sonar.modules",
+      "value": "8D35F526-8E17-477C-B356-2E779DDDA355,8A406F44-60D0-4B1F-A9B4-6767477F0BDF"
+    },
+    {
+      "key": "8D35F526-8E17-477C-B356-2E779DDDA355.sonar.projectKey",
+      "value": "check-project-news:8D35F526-8E17-477C-B356-2E779DDDA355"
+    },
+    {
+      "key": "8D35F526-8E17-477C-B356-2E779DDDA355.sonar.projectName",
+      "value": "lb5_SportNews"
+    },
+    {
+      "key": "8D35F526-8E17-477C-B356-2E779DDDA355.sonar.projectBaseDir",
+      "value": "D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\lb5_SportNews"
+    },
+    {
+      "key": "8D35F526-8E17-477C-B356-2E779DDDA355.sonar.working.directory",
+      "value": "D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\.sonarqube\\out\\.sonar\\mod0"
+    },
+    {
+      "key": "8D35F526-8E17-477C-B356-2E779DDDA355.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "8D35F526-8E17-477C-B356-2E779DDDA355.sonar.tests",
+      "value": ""
+    },
+    {
+      "key": "8D35F526-8E17-477C-B356-2E779DDDA355.sonar.sources",
+      "value": "D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\lb5_SportNews\\ActivationConsumerService.cs,D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\lb5_SportNews\\Controllers\\SportsNewsController.cs,D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\lb5_SportNews\\MetricsRegistry.cs,D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\lb5_SportNews\\Models\\FiltersDTO.cs,D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\lb5_SportNews\\Models\\SportNewsDatabase.cs,D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\lb5_SportNews\\Models\\SportNewsDto.cs,D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\lb5_SportNews\\Models\\Todo_SportNews.cs,D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\lb5_SportNews\\Models\\UserFromUserService.cs,D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\lb5_SportNews\\MongoMetricsHostedService.cs,D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\lb5_SportNews\\Program.cs,D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\lb5_SportNews\\Repository\\ITodoRepository.cs,D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\lb5_SportNews\\Repository\\TodoRepository.cs,D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\lb5_SportNews\\Service\\ITodoService.cs,D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\lb5_SportNews\\Service\\TodoService.cs,D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\lb5_SportNews\\obj\\Debug\\net9.0\\lb5_SportNews.GlobalUsings.g.cs,\"D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\lb5_SportNews\\obj\\Debug\\net9.0\\.NETCoreApp,Version=v9.0.AssemblyAttributes.cs\",D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\lb5_SportNews\\obj\\Debug\\net9.0\\lb5_SportNews.AssemblyInfo.cs,D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\lb5_SportNews\\obj\\Debug\\net9.0\\lb5_SportNews.MvcApplicationPartsAssemblyInfo.cs,D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\lb5_SportNews\\appsettings.Development.json,D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\lb5_SportNews\\appsettings.json,D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\lb5_SportNews\\Dockerfile,D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\lb5_SportNews\\lb5_SportNews.http,D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\lb5_SportNews\\Properties\\launchSettings.json,D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\lb5_SportNews\\obj\\lb5_SportNews.csproj.nuget.dgspec.json,D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\lb5_SportNews\\obj\\project.assets.json,D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\lb5_SportNews\\bin\\Debug\\net9.0\\appsettings.Development.json,D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\lb5_SportNews\\bin\\Debug\\net9.0\\appsettings.json,D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\lb5_SportNews\\bin\\Debug\\net9.0\\lb5_SportNews.deps.json,D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\lb5_SportNews\\bin\\Debug\\net9.0\\lb5_SportNews.runtimeconfig.json,D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\lb5_SportNews\\bin\\Debug\\net9.0\\lb5_SportNews.staticwebassets.endpoints.json,D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\lb5_SportNews\\bin\\Debug\\net9.0\\MvcTestingAppManifest.json,D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\lb5_SportNews\\obj\\Debug\\net9.0\\ApiEndpoints.json,D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\lb5_SportNews\\obj\\Debug\\net9.0\\MvcTestingAppManifest.json,D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\lb5_SportNews\\obj\\Debug\\net9.0\\rjsmcshtml.dswa.cache.json,D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\lb5_SportNews\\obj\\Debug\\net9.0\\rjsmrazor.dswa.cache.json,D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\lb5_SportNews\\obj\\Debug\\net9.0\\rpswa.dswa.cache.json,D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\lb5_SportNews\\obj\\Debug\\net9.0\\staticwebassets.build.endpoints.json,D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\lb5_SportNews\\obj\\Debug\\net9.0\\staticwebassets.build.json"
+    },
+    {
+      "key": "8D35F526-8E17-477C-B356-2E779DDDA355.sonar.cs.analyzer.projectOutPaths",
+      "value": "D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\.sonarqube\\out\\0"
+    },
+    {
+      "key": "8D35F526-8E17-477C-B356-2E779DDDA355.sonar.cs.roslyn.reportFilePaths",
+      "value": "D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\.sonarqube\\out\\0\\Issues.json"
+    },
+    {
+      "key": "8D35F526-8E17-477C-B356-2E779DDDA355.sonar.cs.scanner.telemetry",
+      "value": "D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\.sonarqube\\out\\0\\Telemetry.json"
+    },
+    {
+      "key": "8A406F44-60D0-4B1F-A9B4-6767477F0BDF.sonar.projectKey",
+      "value": "check-project-news:8A406F44-60D0-4B1F-A9B4-6767477F0BDF"
+    },
+    {
+      "key": "8A406F44-60D0-4B1F-A9B4-6767477F0BDF.sonar.projectName",
+      "value": "TestProject1"
+    },
+    {
+      "key": "8A406F44-60D0-4B1F-A9B4-6767477F0BDF.sonar.projectBaseDir",
+      "value": "D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\TestProject1"
+    },
+    {
+      "key": "8A406F44-60D0-4B1F-A9B4-6767477F0BDF.sonar.working.directory",
+      "value": "D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\.sonarqube\\out\\.sonar\\mod1"
+    },
+    {
+      "key": "8A406F44-60D0-4B1F-A9B4-6767477F0BDF.sonar.sourceEncoding",
+      "value": "utf-8"
+    },
+    {
+      "key": "8A406F44-60D0-4B1F-A9B4-6767477F0BDF.sonar.sources",
+      "value": ""
+    },
+    {
+      "key": "8A406F44-60D0-4B1F-A9B4-6767477F0BDF.sonar.tests",
+      "value": "D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\TestProject1\\obj\\project.assets.json,D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\TestProject1\\obj\\TestProject1.csproj.nuget.dgspec.json,D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\TestProject1\\bin\\Debug\\net9.0\\appsettings.Development.json,D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\TestProject1\\bin\\Debug\\net9.0\\appsettings.json,D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\TestProject1\\bin\\Debug\\net9.0\\lb5_SportNews.deps.json,D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\TestProject1\\bin\\Debug\\net9.0\\lb5_SportNews.runtimeconfig.json,D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\TestProject1\\bin\\Debug\\net9.0\\lb5_SportNews.staticwebassets.endpoints.json,D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\TestProject1\\bin\\Debug\\net9.0\\MvcTestingAppManifest.json,D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\TestProject1\\bin\\Debug\\net9.0\\TestProject1.deps.json,D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\TestProject1\\bin\\Debug\\net9.0\\TestProject1.runtimeconfig.json,D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\TestProject1\\obj\\Debug\\net9.0\\MvcTestingAppManifest.json,D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\TestProject1\\UnitTest1.cs"
+    },
+    {
+      "key": "8A406F44-60D0-4B1F-A9B4-6767477F0BDF.sonar.cs.analyzer.projectOutPaths",
+      "value": "D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\.sonarqube\\out\\1"
+    },
+    {
+      "key": "8A406F44-60D0-4B1F-A9B4-6767477F0BDF.sonar.cs.roslyn.reportFilePaths",
+      "value": "D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\.sonarqube\\out\\1\\Issues.json"
+    },
+    {
+      "key": "8A406F44-60D0-4B1F-A9B4-6767477F0BDF.sonar.cs.scanner.telemetry",
+      "value": "D:\\terms_7-8\\ИРиСПС\\labs\\lb5_SportNews\\.sonarqube\\out\\1\\Telemetry.json"
+    },
+    {
+      "key": "sonar.token",
+      "value": "***"
+    },
+    {
+      "key": "sonar.host.url",
+      "value": "http://localhost:9000"
+    },
+    {
+      "key": "sonar.visualstudio.enable",
+      "value": "false"
+    }
+  ]
+}

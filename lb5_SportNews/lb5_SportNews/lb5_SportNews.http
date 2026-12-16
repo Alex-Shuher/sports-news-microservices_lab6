@@ -1,0 +1,6 @@
+@lb5_SportNews_HostAddress = http://localhost:5265
+
+GET {{lb5_SportNews_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
