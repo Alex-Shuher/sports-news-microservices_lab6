@@ -23,7 +23,7 @@ builder.Services.AddCors(options =>
     });
 });
 
-
+//вставляем наши зависимости
 // Add services to the container.
 builder.Services.Configure<UsersDatabase>(
     builder.Configuration.GetSection("UUserDatabase"));
@@ -94,6 +94,7 @@ builder.Services.AddSwaggerGen(c =>
     });
 });
 
+//правда ил нет?
 
 // добавление кэширования
 builder.Services.AddStackExchangeRedisCache(options => {
@@ -140,4 +141,4 @@ app.UseHttpsRedirection();
 app.UseAuthorization();
 app.MapControllers();
 
-app.Run();
+app.Run();// change for CI/CD demo Thu Dec 17 04:09:25 MSK 2026
