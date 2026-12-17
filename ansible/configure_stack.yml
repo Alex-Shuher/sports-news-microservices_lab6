@@ -13,7 +13,7 @@
           - jwt_key | length > 0
         fail_msg: "Секрет jwt_key не задан или пуст!"
 
-    - name: 0. Git: получение актуального состояния репозитория
+    - name: "0. Git: получение актуального состояния репозитория"
       ansible.builtin.git:
         repo: "git@github.com:Alex-Shuher/sports-news-microservices_lab6.git"
         dest: "/mnt/d/terms_7-8/ИРиСПС/labs"
@@ -22,7 +22,7 @@
         force: yes
       register: git_result
 
-    - name: 0.5. CI: Статический анализ SonarScanner
+    - name: "0.5. CI: Статический анализ SonarScanner"
       when: git_result.changed
       community.docker.docker_container:
         name: "sonar-scanner-{{ item.name }}"
