@@ -6,6 +6,13 @@
     - group_vars/secrets.yml
 
   tasks:
+    - name: Валидация секретов (выполняется всегда)
+      ansible.builtin.assert:
+        that:
+          - jwt_key is defined
+          - jwt_key | length > 0
+        fail_msg: "Секрет jwt_key не задан или пуст!"
+
     - name: 0. Git: получение актуального состояния репозитория
       ansible.builtin.git:
         repo: "git@github.com:Alex-Shuher/sports-news-microservices_lab6.git"
@@ -15,7 +22,28 @@
         force: yes
       register: git_result
 
+    - name: 0.5. CI: Статический анализ SonarScanner
+      when: git_result.changed
+      community.docker.docker_container:
+        name: "sonar-scanner-{{ item.name }}"
+        image: sonarsource/sonar-scanner-cli:latest
+        state: started
+        detach: false
+        cleanup: yes
+        command:
+          - "-Dsonar.projectKey={{ item.sonar_project }}"
+          - "-Dsonar.projectBaseDir=/usr/src/{{ item.build | regex_replace('\\.\\./', '') }}"
+          - "-Dsonar.sources=."
+          - "-Dsonar.host.url=http://host.docker.internal:9000"
+          - "-Dsonar.login={{ sonar_token }}"
+        volumes:
+          - "/mnt/d/terms_7-8/ИРиСПС/labs:/usr/src:ro"
+      loop: "{{ docker_services }}"
+      loop_control:
+        label: "{{ item.name }}"
+
     - name: 1. Сборка Docker-образов для сервисов
+      when: git_result.changed
       community.docker.docker_image:
         name: "{{ item.name }}"
         build:
@@ -23,7 +51,6 @@
           args:
             APP_PROJECT: "{{ item.app_project }}"
         source: build
-        force_source: yes
       loop: "{{ docker_services }}"
       
 
@@ -34,6 +61,7 @@
         mode: '644'
 
     - name: 3. Запуск проекта через Docker Compose
+      when: git_result.changed
       community.docker.docker_compose_v2:
         project_src: /mnt/d/terms_7-8/ИРиСПС/labs
         files:

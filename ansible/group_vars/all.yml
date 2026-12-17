@@ -10,6 +10,7 @@ compose_volumes:
 # --- микросервисы ---
 docker_services:
   - name: api-gateway
+    sonar_project: CheckProjectApiGateway
     container: api-gateway
     build: ../ApiGateway/ApiGateway
     app_project: ApiGateway
@@ -22,6 +23,7 @@ docker_services:
       - Jwt__Audience={{ jwt_audience }}
 
   - name: auth-service
+    sonar_project: CheckProjectAuth
     container: auth-service
     build: ../AuthService/AuthService
     app_project: AuthService
@@ -41,6 +43,7 @@ docker_services:
 
   - name: sportnews-service
     container: servicesn
+    sonar_project: CheckProjectNews
     build: ../lb5_SportNews/lb5_SportNews
     app_project: lb5_SportNews 
     ports:
@@ -62,6 +65,7 @@ docker_services:
     labels: 'ssh_enabled: "true"'
 
   - name: users-service
+    sonar_project: CheckProjectUsers
     container: serviceu
     build: ../lb5_Users/lb5_Users
     app_project: lb5_Users
