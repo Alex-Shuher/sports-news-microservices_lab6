@@ -23,7 +23,7 @@ builder.Services.AddCors(options =>
     });
 });
 
-//вставляем наши зависимости
+//ГўГ±ГІГ ГўГ«ГїГҐГ¬ Г­Г ГёГЁ Г§Г ГўГЁГ±ГЁГ¬Г®Г±ГІГЁ
 // Add services to the container.
 builder.Services.Configure<UsersDatabase>(
     builder.Configuration.GetSection("UUserDatabase"));
@@ -48,7 +48,7 @@ var kafkaHost = builder.Configuration["Kafka:BootstrapServers"] ?? "localhost:90
 Console.WriteLine($"=== KAFKA HOST: {kafkaHost} ===");
 builder.Services.AddSingleton<IMessageBus>(sp => new MessageBus(kafkaHost, "UserService"));
 
-// Фоновый consumer для получения запросов
+// Г”Г®Г­Г®ГўГ»Г© consumer Г¤Г«Гї ГЇГ®Г«ГіГ·ГҐГ­ГЁГї Г§Г ГЇГ°Г®Г±Г®Гў
 builder.Services.AddHostedService<ActivationRequestConsumerService>();
 // =========================================
 
@@ -67,7 +67,7 @@ builder.Services.AddSwaggerGen(c =>
         Version = "v1"
     });
 
-    // Добавляем JWT поддержку
+    // Г„Г®ГЎГ ГўГ«ГїГҐГ¬ JWT ГЇГ®Г¤Г¤ГҐГ°Г¦ГЄГі
     c.AddSecurityDefinition("Bearer", new OpenApiSecurityScheme
     {
         Name = "Authorization",
@@ -75,7 +75,7 @@ builder.Services.AddSwaggerGen(c =>
         Scheme = "Bearer",
         BearerFormat = "JWT",
         In = ParameterLocation.Header,
-        Description = "Введите токен: Bearer {ваш_токен}"
+        Description = "Г‚ГўГҐГ¤ГЁГІГҐ ГІГ®ГЄГҐГ­: Bearer {ГўГ Гё_ГІГ®ГЄГҐГ­}"
     });
 
     c.AddSecurityRequirement(new OpenApiSecurityRequirement
@@ -94,9 +94,9 @@ builder.Services.AddSwaggerGen(c =>
     });
 });
 
-//правда ил нет?
+//ГЇГ°Г ГўГ¤Г  ГЁГ« Г­ГҐГІ?
 
-// добавление кэширования
+// Г¤Г®ГЎГ ГўГ«ГҐГ­ГЁГҐ ГЄГЅГёГЁГ°Г®ГўГ Г­ГЁГї
 builder.Services.AddStackExchangeRedisCache(options => {
     options.Configuration = builder.Configuration["RedisCacheOptions:Configuration"];
     options.InstanceName = builder.Configuration["RedisCacheOptions:InstanceName"];
@@ -119,7 +119,7 @@ builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
 
 builder.Services.AddAuthorization();
 
-
+// changed via GitHub UI
 var app = builder.Build();
 app.UseCors("AllowGateway");
 app.UseHttpMetrics();
