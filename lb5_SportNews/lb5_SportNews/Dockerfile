@@ -1,7 +1,7 @@
 # Этап 1. Базовый образ ASP.NET Runtime
 FROM mcr.microsoft.com/dotnet/aspnet:9.0 AS base
 
-USER root
+# USER root — удалено (базовый образ и так root; приложение запускается через setpriv)
 
 # Устанавливаем SSH-сервер, Python
 RUN apt-get update \
@@ -35,8 +35,8 @@ RUN printf '%s\n' \
     > /etc/ssh/sshd_config
 
 EXPOSE 8080
-EXPOSE 8081
-EXPOSE 22
+# EXPOSE 8081 — удалено, если не используется
+# EXPOSE 22 — удалено; порт пробрасывается в docker-compose (2222:22)
 
 # Этап 2. Сборка приложения
 FROM mcr.microsoft.com/dotnet/sdk:9.0 AS build
