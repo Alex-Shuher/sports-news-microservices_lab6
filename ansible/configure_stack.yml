@@ -36,6 +36,7 @@
           - "-Dsonar.sources=."
           - "-Dsonar.host.url=http://host.docker.internal:9000"
           - "-Dsonar.login={{ sonar_token }}"
+          - "-Dsonar.qualitygate.wait=true"
         volumes:
           - "/mnt/d/terms_7-8/ИРиСПС/labs:/usr/src:ro"
       loop: "{{ docker_services }}"
