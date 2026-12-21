@@ -47,7 +47,7 @@ builder.Services.AddScoped<ITodoService, TodoService>();
 var kafkaHost = builder.Configuration["Kafka:BootstrapServers"] ?? "localhost:9092";
 Console.WriteLine($"=== KAFKA HOST: {kafkaHost} ===");
 builder.Services.AddSingleton<IMessageBus>(sp => new MessageBus(kafkaHost, "UserService"));
-
+///////оливье
 // Ôîíîâûé consumer äëÿ ïîëó÷åíèÿ çàïðîñîâ
 builder.Services.AddHostedService<ActivationRequestConsumerService>();
 // =========================================
