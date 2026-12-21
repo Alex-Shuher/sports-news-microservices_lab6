@@ -140,5 +140,5 @@ app.UseAuthorization();
 app.UseHttpsRedirection();
 app.UseAuthorization();
 app.MapControllers();
-
+// demo run $(date)
 app.Run();// change for CI/CD demo Thu Dec 17 04:09:25 MSK 2026
