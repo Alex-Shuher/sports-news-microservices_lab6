@@ -51,7 +51,7 @@ builder.Services.AddSingleton<IMessageBus>(sp => new MessageBus(kafkaHost, "User
 // Ôîíîâûé consumer äëÿ ïîëó÷åíèÿ çàïðîñîâ
 builder.Services.AddHostedService<ActivationRequestConsumerService>();
 // =========================================
-
+//////give upppp
 builder.Services.AddHostedService<MongoMetricsHostedService>();
 
 builder.Services.AddControllers();
