@@ -19,7 +19,7 @@ builder.Services.AddCors(options =>
 
 builder.WebHost.UseUrls("http://*:8080");
 
-// HttpClient для UserService
+// HttpClient Г¤Г«Гї UserService
 builder.Services.AddHttpClient("UserService", client =>
 {
     client.BaseAddress = new Uri(builder.Configuration["UserService:Url"] ?? "http://serviceu:8080");
@@ -59,7 +59,7 @@ builder.Services.AddSwaggerGen(c =>
         Title = "AuthService API",
         Version = "v1"
     });
-
+//i wanna be your slaver
     c.AddSecurityDefinition("Bearer", new OpenApiSecurityScheme
     {
         Name = "Authorization",
@@ -67,7 +67,7 @@ builder.Services.AddSwaggerGen(c =>
         Scheme = "Bearer",
         BearerFormat = "JWT",
         In = ParameterLocation.Header,
-        Description = "Введите токен: Bearer {ваш_токен}"
+        Description = "Г‚ГўГҐГ¤ГЁГІГҐ ГІГ®ГЄГҐГ­: Bearer {ГўГ Гё_ГІГ®ГЄГҐГ­}"
     });
 
     c.AddSecurityRequirement(new OpenApiSecurityRequirement
